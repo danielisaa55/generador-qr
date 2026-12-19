@@ -1,4 +1,8 @@
-# Generador de QR
+# 🔳 Generador de QR
+
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
+![Windows](https://img.shields.io/badge/plataforma-Windows-0078D6?logo=windows&logoColor=white)
+![Status](https://img.shields.io/badge/status-funcional-brightgreen)
 
 Programa de Windows para crear códigos QR y guardarlos en PNG, JPG, SVG o PDF.
 No necesita internet ni tener Python instalado.
